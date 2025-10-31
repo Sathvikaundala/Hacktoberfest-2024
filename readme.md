@@ -4,7 +4,9 @@
 
 ## Welcome to Hacktoberfest 2024! 🎉
 
-This repository is designed to help beginners make their first successful pull request and contribute to open source. 🌱
+TA beginner-friendly repository created to help new contributors participate in **Hacktoberfest 2024** and learn the basics of open-source collaboration. 🌱  
+This project welcomes improvements, documentation updates, and learning-focused contributions.
+
 
 ![opengraph 9dc60c9d](https://github.com/user-attachments/assets/50bdc4c9-1cd2-45cd-84b5-1ec362f8e903)
 
